@@ -1,6 +1,6 @@
 > [!NOTE]
-> Read-only mirror of [`templates/composed-server`](https://github.com/Miragon/pulse/tree/v0.35.0/templates/composed-server)
-> in [Miragon/pulse](https://github.com/Miragon/pulse) at v0.35.0. Open issues and pull requests there.
+> Read-only mirror of [`templates/composed-server`](https://github.com/Miragon/pulse/tree/v0.36.0/templates/composed-server)
+> in [Miragon/pulse](https://github.com/Miragon/pulse) at v0.36.0. Open issues and pull requests there.
 >
 > Created your repository from this template? It does not update itself.
 > Each [release of this mirror](https://github.com/Miragon/pulse-starter/releases)
@@ -164,11 +164,14 @@ while the server listens on IPv4.
 claude mcp add --transport http my-mcp-server http://localhost:8400/mcp
 ```
 
-**claude.ai (custom connector):** needs a deployed server reachable over the
-public internet (Settings → Connectors → Add custom connector with your
-`https://…/mcp` URL); localhost is not reachable from Anthropic's
-infrastructure. To try a local build against a hosted assistant, tunnel it
-(`cloudflared tunnel --url http://localhost:8400`) and set `MCP_URL` to the
+**claude.ai (custom connector):** needs a deployed server reachable from the
+public internet over HTTPS on port 443; localhost is not reachable from
+Anthropic's infrastructure. On Pro and Max add it with your `https://…/mcp` URL
+under Customize → Connectors (claude.ai/customize/connectors) → + Add → Add
+custom connector. On Team and Enterprise an Owner adds it under Organization
+settings → Connectors → Add → Custom → Web, then each member connects it under
+Customize → Connectors. To try a local build against a hosted assistant, tunnel
+it (`cloudflared tunnel --url http://localhost:8400`) and set `MCP_URL` to the
 `https://` origin the tunnel prints, as the `setup-server` skill shows.
 
 ## Built for AI-assisted development
@@ -238,7 +241,10 @@ A widget takes its UI from the design kit `@miragon/pulse-ui` (primitives,
 `WidgetHeader`, `KpiGrid`, the table cells, the formatters, the theme) and
 reaches the host through the view runtime `@miragon/pulse-widget-shell/widgets`
 (`useViewData`, `ListTable`, `QueryFallback`, `TestViewHost` for tests).
-`modules/mcp-notes/src/widgets/notes-list.tsx` shows both imports.
+`modules/mcp-notes/src/widgets/notes-list.tsx` shows both imports. A view
+outside the bundle, a finished HTML document on the kit, and why
+`server/vite.config.ts` keeps `VIEW_BUNDLE_DEDUPE`: the UI kit's
+[MCP App views](https://miragon.github.io/pulse/kit/views).
 
 ## Configuration
 

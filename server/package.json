@@ -22,15 +22,15 @@
   },
   "dependencies": {
     "@acme/mcp-notes": "workspace:*",
-    "@miragon/pulse-engine-connector": "0.35.0",
-    "@miragon/pulse-widget-shell": "0.35.0",
+    "@miragon/pulse-engine-connector": "0.36.0",
+    "@miragon/pulse-widget-shell": "0.36.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@miragon/pulse-blocks": "0.35.0",
-    "@miragon/pulse-ui": "0.35.0",
+    "@miragon/pulse-blocks": "0.36.0",
+    "@miragon/pulse-ui": "0.36.0",
     "@modelcontextprotocol/client": "2.4.0",
-    "@modelcontextprotocol/inspector": "2.16.0",
+    "@modelcontextprotocol/inspector": "2.17.0",
     "@tailwindcss/vite": "4.3.5",
     "@tanstack/react-query": "5.108.4",
     "@types/node": "22.20.7",
@@ -38,13 +38,13 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "cross-env": "10.1.0",
-    "lucide-react": "1.79.0",
+    "lucide-react": "1.83.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "tailwindcss": "4.3.5",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vitest": "5.1.2"
   }
 }
