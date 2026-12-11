@@ -1,6 +1,6 @@
 > [!NOTE]
-> Read-only mirror of [`templates/composed-server`](https://github.com/Miragon/pulse/tree/v0.40.0/templates/composed-server)
-> in [Miragon/pulse](https://github.com/Miragon/pulse) at v0.40.0. Open issues and pull requests there.
+> Read-only mirror of [`templates/composed-server`](https://github.com/Miragon/pulse/tree/v0.41.0/templates/composed-server)
+> in [Miragon/pulse](https://github.com/Miragon/pulse) at v0.41.0. Open issues and pull requests there.
 >
 > Created your repository from this template? It does not update itself.
 > Each [release of this mirror](https://github.com/Miragon/pulse-starter/releases)
@@ -126,6 +126,10 @@ pnpm format:check                           # Prettier, the style in .prettierrc
   module's tools, stop `pnpm dev` and start it again. Reopen a view in the
   inspector to see the new bundle.
 - `pnpm typecheck` is the only check that type-checks widget `.tsx` code.
+- Stricter compiler flags are yours to choose: the starter's code, its tests
+  included, meets `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes`,
+  and the Pulse libraries hand your type checker declarations, so a flag you
+  add to a tsconfig checks your own code alone.
 - If port 8400 is taken, the server does not start and says so
   (`listen EADDRINUSE`): stop what holds it (the stock Pulse image, say) or
   set `PORT` in `.env`. An assistant pointed at 8400 talks to whatever holds
