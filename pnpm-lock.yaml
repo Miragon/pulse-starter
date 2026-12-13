@@ -21,11 +21,11 @@ importers:
   modules/mcp-notes:
     devDependencies:
       '@miragon/pulse-ui':
-        specifier: 0.43.0
-        version: 0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
+        specifier: 0.44.0
+        version: 0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
       '@miragon/pulse-widget-shell':
-        specifier: 0.43.0
-        version: 0.43.0(@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        specifier: 0.44.0
+        version: 0.44.0(@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       '@tanstack/react-query':
         specifier: 5.108.4
         version: 5.108.4(@types/react@19.3.3)(react@19.3.1)
@@ -66,21 +66,21 @@ importers:
         specifier: workspace:*
         version: link:../modules/mcp-notes
       '@miragon/pulse-engine-connector':
-        specifier: 0.43.0
-        version: 0.43.0(2c61a549f37af53205cdcd8f7ac25bad)
+        specifier: 0.44.0
+        version: 0.44.0(dabaecb07b6a65d45de4255da1668037)
       '@miragon/pulse-widget-shell':
-        specifier: 0.43.0
-        version: 0.43.0(@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        specifier: 0.44.0
+        version: 0.44.0(@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       zod:
         specifier: 4.6.7
         version: 4.6.7
     devDependencies:
       '@miragon/pulse-blocks':
-        specifier: 0.43.0
-        version: 0.43.0(@miragon/pulse-engine-core@0.43.0)(@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 0.44.0
+        version: 0.44.0(@miragon/pulse-engine-core@0.44.0)(@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@miragon/pulse-ui':
-        specifier: 0.43.0
-        version: 0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
+        specifier: 0.44.0
+        version: 0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
       '@modelcontextprotocol/client':
         specifier: 2.4.0
         version: 2.4.0
@@ -356,43 +356,43 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@miragon/pulse-blocks@0.43.0':
-    resolution: {integrity: sha512-Bu5cx1xF0hG/u1BAHM4tjPUD++P3REpvnkQFlKFrIyI3k3EyFX4g6gPP68jhfY9uz1Sf7DxTdLVqRmqWxQ7YwQ==}
+  '@miragon/pulse-blocks@0.44.0':
+    resolution: {integrity: sha512-vawpw8oH2CQYukJa4tUgD7v9iDzubuvxplLftR//TaLaSAbB8kCGIMujsSwOwNoRybNPEVQFg2IXnrgQtwT3kQ==}
     engines: {node: '>=22.22.2'}
     peerDependencies:
-      '@miragon/pulse-ui': ^0.43.0
+      '@miragon/pulse-ui': ^0.44.0
       lucide-react: ^0.562.0 || ^1.0.0
       react: ^19.2.0
       react-dom: ^19.2.0
 
-  '@miragon/pulse-board@0.43.0':
-    resolution: {integrity: sha512-EEINhrYJecbnfg2YWOiP0vXjtA4UVW0V4t6F7c0hTl2RcfjsZXpvtm7D6XZ70eV4HTqGf1UGr2buSiz8n/NgGg==}
+  '@miragon/pulse-board@0.44.0':
+    resolution: {integrity: sha512-SpSIhY42YOrnlAYyIyO6EZ+duF1TBWjo3SnVY5wxxq7L+tA504Zip8Bsq/+eJVU0aArlGuw40OX85kAIZludPA==}
     engines: {node: '>=22.22.2'}
     peerDependencies:
-      '@miragon/pulse-engine-core': ^0.43.0
+      '@miragon/pulse-engine-core': ^0.44.0
     peerDependenciesMeta:
       '@miragon/pulse-engine-core':
         optional: true
 
-  '@miragon/pulse-c7-client@0.43.0':
-    resolution: {integrity: sha512-PeYJC/b4uyE7nOqs7aGCrU+BBI457B8N9ovwhLIlv/4kUWTxB0ZhZMN3onuytyTw3SgooRDqsKP61UIQw7vwYQ==}
+  '@miragon/pulse-c7-client@0.44.0':
+    resolution: {integrity: sha512-Or4Lu3DHjJYgBVeEdVXp04cb45iElrO/jqpWt2ypPOtgKqp2eCBUjGEBWLy9ewmiMCnX+/0ei+YKEVzqKK5PlQ==}
     engines: {node: '>=22'}
 
-  '@miragon/pulse-c7-core@0.43.0':
-    resolution: {integrity: sha512-6U5BBjmbfIR1/rszBeYwmhwsnfF9d2+jLrTGL1AkujJZwo9v4wz41uektWZXjnx6T0NzwF7ZgC6I0TYO/6/5ww==}
+  '@miragon/pulse-c7-core@0.44.0':
+    resolution: {integrity: sha512-puUE4MBR0E+36KRnRR8yMztY6HIUkTweGeQ/ioP6sq5jOj6iJQFWmyORvRQaFBMdSm8RJnkClQx2kXh+6w77cQ==}
     engines: {node: '>=22.22.2'}
 
-  '@miragon/pulse-c8-core@0.43.0':
-    resolution: {integrity: sha512-V5YGlZsbpjeaQAauz9vUWjB/kpQ4mn8vh8s0PTlrz6p2KJapTXrk4Q31roMrROVnaXMZY3a0FdWzziGag99s+A==}
+  '@miragon/pulse-c8-core@0.44.0':
+    resolution: {integrity: sha512-eR6g9obkknjI2rrCmNOzSXaAHf7b2hMbkIeFjsPAC+mkbGEX+Yci/8Vk1YU1Yp/ukH+++DymbZsEKBu82Za1Wg==}
     engines: {node: '>=22.22.2'}
 
-  '@miragon/pulse-engine-connector@0.43.0':
-    resolution: {integrity: sha512-snbhzEkFpYsuGGeivufv57O9M99CrNSXgwEpId7xqUcpkUKVJNMmlxWRRRJ6ju8Kkq3jcsEuU3VarWV8Dvz1pw==}
+  '@miragon/pulse-engine-connector@0.44.0':
+    resolution: {integrity: sha512-ICsD1OtfxYPI3bgmBwNecC2J3vpMWxMOM/gL4C23DexARyYa9doIuD026WQjTrTIzzapsiLayHaeUx3LEoTOQA==}
     engines: {node: '>=22.22.2'}
     peerDependencies:
-      '@miragon/pulse-blocks': ^0.43.0
-      '@miragon/pulse-ui': ^0.43.0
-      '@miragon/pulse-widget-shell': ^0.43.0
+      '@miragon/pulse-blocks': ^0.44.0
+      '@miragon/pulse-ui': ^0.44.0
+      '@miragon/pulse-widget-shell': ^0.44.0
       bpmn-js: ^18.31.1
       lucide-react: ^0.562.0 || ^1.0.0
       react: ^19.2.0
@@ -410,32 +410,32 @@ packages:
       react-dom:
         optional: true
 
-  '@miragon/pulse-engine-core@0.43.0':
-    resolution: {integrity: sha512-hcAGg9bdSQ6szJpQlp4zM7m+3CW6F5yuH4NF0FeaKtis/juRL25psoebPg2UZSk7PX4QJXNexyftoos2cX4alA==}
+  '@miragon/pulse-engine-core@0.44.0':
+    resolution: {integrity: sha512-9uEjPXnDvZ3E/b1cnip3VI9zUDBQDgL05l9L1bZOlYMzc+TVrSflVI/zI7jtxCnaBTRvyrMf67Dc8WScC3Tq2w==}
     engines: {node: '>=22.22.2'}
 
-  '@miragon/pulse-http@0.43.0':
-    resolution: {integrity: sha512-PZlMA/icFp+LaPfQ/nLasr7tZrGfjKZ5eSMsIaqDPC8wuu5jEgLa6U4bWFukK7saLls6JDc9Zmkoksd7SzrS7A==}
+  '@miragon/pulse-http@0.44.0':
+    resolution: {integrity: sha512-vnJSPz/GTxuIdvvofV1PQafgmN5mW0QotUyjGOcprs4+FTQ8XDzeQQ36+XGAGy3AGCRSNsdcbhE8qm8XmZAbRw==}
     engines: {node: '>=22.22.2'}
 
-  '@miragon/pulse-profile@0.43.0':
-    resolution: {integrity: sha512-MR+bjmkJXsxq/J3yWE2Z+/3RFX5reDDX4nX8wW0ZxdQxgTap+DqVUnaucmNVVFw0xRqEuao0NEb0mcDckrAVJA==}
+  '@miragon/pulse-profile@0.44.0':
+    resolution: {integrity: sha512-ITV/LEhSqaFFkLJmfUBq6WhrYmm+JxNm7LTWxhUqirhztglY5NbpYrjx/3+lfa9Q3c58v13u3reSG4140L1N2w==}
     engines: {node: '>=22.22.2'}
 
-  '@miragon/pulse-screens@0.43.0':
-    resolution: {integrity: sha512-Ldu7wkwhPCPs4t5s5/IBjvk6GvYFPaOBC6Lhcil1qXD2/7yauYhVYgydGWlABnMX0yGypTNtgDMLA3yamng4Ew==}
+  '@miragon/pulse-screens@0.44.0':
+    resolution: {integrity: sha512-pvVTKM2kDfUF/gT9+eb4MrQmGTbSGAD0Y1dYZyHghKCszRr06Yb/AprgG1wyW00FwsPGFk5RkEcBkwlphz8zRA==}
     engines: {node: '>=22.22.2'}
     peerDependencies:
-      '@miragon/pulse-board': ^0.43.0
-      '@miragon/pulse-engine-core': ^0.43.0
+      '@miragon/pulse-board': ^0.44.0
+      '@miragon/pulse-engine-core': ^0.44.0
     peerDependenciesMeta:
       '@miragon/pulse-board':
         optional: true
       '@miragon/pulse-engine-core':
         optional: true
 
-  '@miragon/pulse-ui@0.43.0':
-    resolution: {integrity: sha512-98G2HxCJnUWrcdFKYxrkNW3SNR4do0/vRja9kgVnCaToTv1LJTJfXlolZc6WbSPqNQ0gk6wRj1UQMSfiSpx6DQ==}
+  '@miragon/pulse-ui@0.44.0':
+    resolution: {integrity: sha512-t0pCote4yXin5C4VFxhPnnAjkOI7qdS6tcnAjPU9OhamMk4lGDrb+tEo5L7V+mlsolC1FSkKV5d46/MMJ0gZnw==}
     engines: {node: '>=22.22.2'}
     peerDependencies:
       bpmn-js: ^18.31.1
@@ -452,11 +452,11 @@ packages:
       typescript:
         optional: true
 
-  '@miragon/pulse-widget-shell@0.43.0':
-    resolution: {integrity: sha512-JKdit7qbE0woneqwljrASUARqKKI1XQg9sBoyv7/ThlamYVdTis74rO5bMJS9PJL3oCjhYIC/QZCIiLMNW15bQ==}
+  '@miragon/pulse-widget-shell@0.44.0':
+    resolution: {integrity: sha512-/2wdktVrZEdR90SI64w2lpoEnskQ1Mohx0VmqYpojvR8G6F97NJRxH9/hLyvI6owKK7d9K6jjHI17k3y+3gokQ==}
     engines: {node: '>=22.22.2'}
     peerDependencies:
-      '@miragon/pulse-ui': ^0.43.0
+      '@miragon/pulse-ui': ^0.44.0
       '@tanstack/react-query': ^5.103.2
       lucide-react: ^0.562.0 || ^1.0.0
       react: ^19.2.0
@@ -2727,63 +2727,63 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@miragon/pulse-blocks@0.43.0(@miragon/pulse-engine-core@0.43.0)(@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@miragon/pulse-blocks@0.44.0(@miragon/pulse-engine-core@0.44.0)(@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@miragon/pulse-board': 0.43.0(@miragon/pulse-engine-core@0.43.0)
-      '@miragon/pulse-screens': 0.43.0(@miragon/pulse-board@0.43.0(@miragon/pulse-engine-core@0.43.0))(@miragon/pulse-engine-core@0.43.0)
-      '@miragon/pulse-ui': 0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
+      '@miragon/pulse-board': 0.44.0(@miragon/pulse-engine-core@0.44.0)
+      '@miragon/pulse-screens': 0.44.0(@miragon/pulse-board@0.44.0(@miragon/pulse-engine-core@0.44.0))(@miragon/pulse-engine-core@0.44.0)
+      '@miragon/pulse-ui': 0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
       lucide-react: 1.83.0(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@miragon/pulse-engine-core'
 
-  '@miragon/pulse-board@0.43.0(@miragon/pulse-engine-core@0.43.0)':
+  '@miragon/pulse-board@0.44.0(@miragon/pulse-engine-core@0.44.0)':
     optionalDependencies:
-      '@miragon/pulse-engine-core': 0.43.0
+      '@miragon/pulse-engine-core': 0.44.0
 
-  '@miragon/pulse-c7-client@0.43.0': {}
+  '@miragon/pulse-c7-client@0.44.0': {}
 
-  '@miragon/pulse-c7-core@0.43.0':
+  '@miragon/pulse-c7-core@0.44.0':
     dependencies:
-      '@miragon/pulse-engine-core': 0.43.0
+      '@miragon/pulse-engine-core': 0.44.0
 
-  '@miragon/pulse-c8-core@0.43.0':
+  '@miragon/pulse-c8-core@0.44.0':
     dependencies:
-      '@miragon/pulse-engine-core': 0.43.0
+      '@miragon/pulse-engine-core': 0.44.0
 
-  '@miragon/pulse-engine-connector@0.43.0(2c61a549f37af53205cdcd8f7ac25bad)':
+  '@miragon/pulse-engine-connector@0.44.0(dabaecb07b6a65d45de4255da1668037)':
     dependencies:
-      '@miragon/pulse-board': 0.43.0(@miragon/pulse-engine-core@0.43.0)
-      '@miragon/pulse-c7-client': 0.43.0
-      '@miragon/pulse-c7-core': 0.43.0
-      '@miragon/pulse-c8-core': 0.43.0
-      '@miragon/pulse-engine-core': 0.43.0
-      '@miragon/pulse-http': 0.43.0
-      '@miragon/pulse-profile': 0.43.0
-      '@miragon/pulse-screens': 0.43.0(@miragon/pulse-board@0.43.0(@miragon/pulse-engine-core@0.43.0))(@miragon/pulse-engine-core@0.43.0)
-      '@miragon/pulse-widget-shell': 0.43.0(@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+      '@miragon/pulse-board': 0.44.0(@miragon/pulse-engine-core@0.44.0)
+      '@miragon/pulse-c7-client': 0.44.0
+      '@miragon/pulse-c7-core': 0.44.0
+      '@miragon/pulse-c8-core': 0.44.0
+      '@miragon/pulse-engine-core': 0.44.0
+      '@miragon/pulse-http': 0.44.0
+      '@miragon/pulse-profile': 0.44.0
+      '@miragon/pulse-screens': 0.44.0(@miragon/pulse-board@0.44.0(@miragon/pulse-engine-core@0.44.0))(@miragon/pulse-engine-core@0.44.0)
+      '@miragon/pulse-widget-shell': 0.44.0(@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       bpmn-js: 18.33.1
       zod: 4.6.7
     optionalDependencies:
-      '@miragon/pulse-blocks': 0.43.0(@miragon/pulse-engine-core@0.43.0)(@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@miragon/pulse-ui': 0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
+      '@miragon/pulse-blocks': 0.44.0(@miragon/pulse-engine-core@0.44.0)(@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@miragon/pulse-ui': 0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
       lucide-react: 1.83.0(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@miragon/pulse-engine-core@0.43.0': {}
+  '@miragon/pulse-engine-core@0.44.0': {}
 
-  '@miragon/pulse-http@0.43.0': {}
+  '@miragon/pulse-http@0.44.0': {}
 
-  '@miragon/pulse-profile@0.43.0': {}
+  '@miragon/pulse-profile@0.44.0': {}
 
-  '@miragon/pulse-screens@0.43.0(@miragon/pulse-board@0.43.0(@miragon/pulse-engine-core@0.43.0))(@miragon/pulse-engine-core@0.43.0)':
+  '@miragon/pulse-screens@0.44.0(@miragon/pulse-board@0.44.0(@miragon/pulse-engine-core@0.44.0))(@miragon/pulse-engine-core@0.44.0)':
     optionalDependencies:
-      '@miragon/pulse-board': 0.43.0(@miragon/pulse-engine-core@0.43.0)
-      '@miragon/pulse-engine-core': 0.43.0
+      '@miragon/pulse-board': 0.44.0(@miragon/pulse-engine-core@0.44.0)
+      '@miragon/pulse-engine-core': 0.44.0
 
-  '@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)':
+  '@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)':
     dependencies:
       '@fontsource-variable/geist': 5.3.0
       '@fontsource-variable/geist-mono': 5.3.0
@@ -2803,12 +2803,12 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@miragon/pulse-widget-shell@0.43.0(@miragon/pulse-ui@0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@miragon/pulse-widget-shell@0.44.0(@miragon/pulse-ui@0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3))(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
       '@fontsource-variable/geist': 5.3.0
       '@fontsource-variable/geist-mono': 5.3.0
-      '@miragon/pulse-http': 0.43.0
-      '@miragon/pulse-profile': 0.43.0
+      '@miragon/pulse-http': 0.44.0
+      '@miragon/pulse-profile': 0.44.0
       '@modelcontextprotocol/ext-apps': 2.0.4(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@modelcontextprotocol/server@2.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       '@modelcontextprotocol/node': 2.1.2(@modelcontextprotocol/server@2.4.0)
       '@modelcontextprotocol/server': 2.4.0
@@ -2817,7 +2817,7 @@ snapshots:
       prom-client: 15.1.3
       zod: 4.6.7
     optionalDependencies:
-      '@miragon/pulse-ui': 0.43.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
+      '@miragon/pulse-ui': 0.44.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(bpmn-js@18.33.1)(lucide-react@1.83.0(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)(typescript@5.9.3)
       '@tanstack/react-query': 5.108.4(@types/react@19.3.3)(react@19.3.1)
       lucide-react: 1.83.0(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
